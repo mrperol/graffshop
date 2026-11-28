@@ -1,2 +1,0 @@
-# graffshop
-graffiti  game
